@@ -1,0 +1,28 @@
+Aplicativo de Controle de Despesas
+Objetivo:
+
+Construir um aplicativo Android nativo para registro e gerenciamento de despesas pessoais. O aplicativo deve permitir que o usuário insira novas despesas, visualize uma lista com todos os seus gastos, edite os detalhes de um lançamento incorreto e exclua registros que não são mais necessários. As informações devem ser salvas de forma persistente em um banco de dados local.
+
+Requisitos Funcionais:
+
+Tela Principal (Histórico de Despesas):
+Exibir uma lista cronológica (da mais recente para a mais antiga) de todas as despesas cadastradas.
+Cada item da lista deve mostrar claramente a descrição da despesa, o valor e a data.
+A tela deve conter um botão de acesso rápido (como um FloatingActionButton) para adicionar uma nova despesa.
+Um toque em qualquer item da lista deve levar o usuário para a tela de edição, com os dados daquela despesa específica já carregados nos campos.
+Tela de Adicionar/Editar Despesa:
+Um formulário intuitivo para inserir ou modificar as informações de uma despesa.
+Campos:
+Descrição: Um campo de texto para o usuário descrever o gasto (ex: "Almoço no restaurante"). Campo obrigatório.
+Valor: Um campo de entrada numérica para o custo da despesa (ex: 45.50). Campo obrigatório.
+Categoria: Um seletor (ex: Spinner) que permita ao usuário categorizar o gasto (ex: "Alimentação", "Transporte", "Lazer", "Contas", "Outros").
+Data: Um campo de texto que, ao ser tocado, abre um seletor de data (DatePickerDialog) para que o usuário possa escolher o dia em que a despesa ocorreu.
+Ações:
+Um botão "Salvar": Responsável por persistir uma nova despesa no banco de dados ou por aplicar as atualizações a uma despesa existente.
+Um botão "Excluir": Visível apenas durante a edição de uma despesa, permitindo sua remoção permanente do banco de dados (recomenda-se o uso de um diálogo de confirmação para evitar exclusões acidentais).
+Após salvar ou excluir, o aplicativo deve retornar automaticamente para a tela principal, que deve ser atualizada para refletir a mudança.
+Requisitos Técnicos:
+
+Linguagem de Programação: Kotlin.
+Construção da Interface (UI): Os layouts devem ser definidos usando arquivos XML.
+Persistência de Dados: É obrigatório o uso da biblioteca Room para a criação e o gerenciamento do banco de dados SQLite local.
